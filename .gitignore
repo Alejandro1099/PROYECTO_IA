@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+
+# Gradio
+.gradio/
+flagged/
