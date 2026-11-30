@@ -1,0 +1,10 @@
+venv/
+.venv/
+.git/
+data/
+notebooks/
+docs/
+**/__pycache__/
+*.pyc
+.env
+.gradio/

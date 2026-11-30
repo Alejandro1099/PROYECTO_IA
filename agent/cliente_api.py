@@ -1,9 +1,12 @@
 # Se encarga de comunicarse con la API
 
+import os
 import requests
 
-URL_API = "http://127.0.0.1:8999"
-TIEMPO_ESPERA = 10             
+# Dirección de la API: en Docker se toma de la variable de entorno URL_API;
+# si no existe (ejecución local), se usa 127.0.0.1:8000
+URL_API = os.getenv("URL_API", "http://127.0.0.1:8000")
+TIEMPO_ESPERA = 10
 
 
 def verificar_api():
