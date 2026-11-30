@@ -1,6 +1,6 @@
 # Manual de Instalación – Agente de Evaluación de Riesgo Crediticio
 
-29 de noviembre de 2026 · Alejandro
+Alejandro Ramos - 20181005280
 
 ## 1. Introducción
 
